@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: quick-start
+  ai:
+    deepseek:
+      api-key: ${deepseek-api-key}
+      base-url: https://api.deepseek.com/v1
+    dashscope:
+      api-key: ${aliQWen-api-key}
+      chat:
+        options:
+          model: qwen-plus
+    ollama:
+      chat:
+        model: qwen:4b
